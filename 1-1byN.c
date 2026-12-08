@@ -1,7 +1,7 @@
 //PRINT A SERIES 1 TO 1/n
 #include<stdio.h> 
 void main()
-{
+{ 
 	int n,i;
 	printf("Enter the value of n");  
 	scanf("%d",&n);  
